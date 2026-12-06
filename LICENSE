@@ -1,0 +1,27 @@
+ArchWeft · 织构 Software License Agreement
+Copyright (c) 2026 ArchWeft (https://www.archweft.com). All rights reserved.
+
+1. Proprietary Software
+   ArchWeft ("the Software"), including its source code, desktop applications,
+   CLI tools, MCP server, and associated assets, is proprietary software and is
+   NOT open source. All intellectual property rights remain with ArchWeft.
+
+2. Free for Personal Use
+   Individual users are granted a non-exclusive, non-transferable, revocable
+   license to download, install, and use the core local-first features of the
+   Software free of charge for personal use.
+
+3. Commercial, Pro, Team & Enterprise Features
+   Future Pro, multi-user cloud collaboration, Team, and Enterprise features
+   may require a paid subscription or perpetual license under separate
+   commercial terms published at https://www.archweft.com.
+
+4. Restrictions
+   You may not reverse-engineer, decompile, redistribute, sublicense, resell,
+   or publish the Software or its source code without prior written permission
+   from ArchWeft.
+
+5. Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL ARCHWEFT BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
